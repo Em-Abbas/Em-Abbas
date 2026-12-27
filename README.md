@@ -12,6 +12,10 @@ I'm the Founder & CTO of **[Alayra Systems](https://www.alayrasystems.com)** in 
 
 The desktop AI coding app. It works inside your own projects on your PC, shows every change first and asks before it acts. Our own Rust engine owns the context, the model choice, the safety checks and the loop: the AI is a tool inside our system, not a wrapper around someone else's product.
 
+<p align="center">
+  <img src="alayra-code.svg" width="100%" alt="Alayra Code at work: you ask for a change; it works in a separate copy of your project, shows the change first, runs your tests in the copy, and merges only when you say yes.">
+</p>
+
 - **Several chats at once**, each task in its own separate copy of the project. Review the copy file by file before you merge.
 - **Helper agents**, up to three at once, working in their own chats and reporting back.
 - **Tests before Merge**: a copy runs your project's tests first, and Undo takes back any reply's changes.
@@ -31,11 +35,9 @@ AI images and short videos, including story videos with captions and voice-over.
 
 ## Shipping
 
-| | |
-| --- | --- |
-| **23** | beta releases of Alayra Code since the public beta on 8 November 2026 |
-| **780,000+** | lines of our own code across 8 main repositories, tests included, built mostly with AI coding agents |
-| **10 people** | use a CRM we built every day, handling about 70 to 100 leads a day |
+<p align="center">
+  <img src="stats.svg" width="100%" alt="23 beta releases of Alayra Code since the public beta on 8 November 2026. Over 780,000 lines of our own code across 8 main repositories, tests included, built mostly with AI coding agents. 10 people use a CRM we built every day, handling about 70 to 100 leads a day.">
+</p>
 
 ## Open source
 
